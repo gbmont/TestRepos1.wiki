@@ -1,0 +1,6 @@
+WIKI zum Testprojekt 1
+======================
+
+Und hier das WIKI zum ersten Testprojekt.
+
+Das Testprojekt ist nur dazu da die Möglichkeiten von Github kennen zu lernen.
